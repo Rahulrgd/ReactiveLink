@@ -43,3 +43,11 @@ This project demonstrates how to build two Spring Boot applications: one using t
 2. Set up and run both applications.
 3. Test the communication between the WebClient and the User-Service.
 4. Explore the code to understand how WebClient works in a reactive environment.
+## Configuration
+
+Database credentials are read from environment variables (nothing is hardcoded):
+
+```bash
+export DB_USERNAME=root        # optional, defaults to root
+export DB_PASSWORD=<your-mysql-password>
+```
