@@ -51,3 +51,7 @@ Database credentials are read from environment variables (nothing is hardcoded):
 export DB_USERNAME=root        # optional, defaults to root
 export DB_PASSWORD=<your-mysql-password>
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
